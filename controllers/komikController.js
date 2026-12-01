@@ -128,3 +128,9 @@ async function deleteKomik(req, res) {
     }
 }
     
+module.exports = {
+    getAll,
+    create,
+    update,
+    remove
+};
